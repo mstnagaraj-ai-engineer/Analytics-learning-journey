@@ -1,30 +1,41 @@
-# Analytics Learning Journey
+# Analytics Engineer Learning Journey
 
-Hi! I'm Nagaraj, an Analytics professional with 15+ years in banking.
+## About Me
+Senior Manager at Standard Chartered Bank with 15+ years in banking analytics.
+Transitioning to Analytics Engineer role by learning modern data stack.
 
-Currently upgrading my skills to become an Analytics Engineer.
+## Skills I'm Building
+- [ ] dbt (Data Build Tool)
+- [ ] BigQuery / Cloud Data Warehouses
+- [ ] Python for Data Engineering
+- [ ] Git & Version Control
+- [ ] Airflow (Orchestration)
 
-## 🎯 Goals
-- Master modern data stack (dbt, Airflow, BigQuery)
-- Build 10+ portfolio projects
-- Transition to Analytics Engineer role
+## Progress Tracker
 
-## 📚 Learning Path
-- [x] Started December 2025
-- [ ] Google Advanced Data Analytics Certificate
-- [ ] IBM Data Engineering Certificate
-- [ ] Build ETL pipelines
-- [ ] Cloud platform mastery
+| Week | What I Learned | Hours |
+|------|----------------|-------|
+| Week 1 | dbt Fundamentals - Models, Sources | 5 |
+| Week 2 | | |
+| Week 3 | | |
 
-## 🛠️ Skills I'm Building
-- **Languages:** Python, SQL
-- **Tools:** dbt, Airflow, Git
-- **Cloud:** Google Cloud Platform
-- **Current:** Power BI, Tableau (Expert)
+## Projects (Coming Soon)
+1. Banking Analytics Pipeline (dbt)
+2. Customer Segmentation (Python + SQL)
+3. Automated Reporting Dashboard
 
-## 📫 Connect
-- LinkedIn: (https://www.linkedin.com/in/nagaraj-tamilmani/)
-- Email: m.s.t.nagaraj@gmail.com
+## Connect
+- LinkedIn: [Nagaraj Tamilmani](https://linkedin.com/in/nagaraj-tamilmani)
+- Learning in public. Follow along!
+```
 
----
-*Last updated: December 2025*
+**2. Create a folder structure:**
+```
+Analytics-learning-journey/
+├── README.md
+├── week-1/
+│   └── notes.md
+├── week-2/
+│   └── notes.md
+└── projects/
+    └── (empty for now)
