@@ -27,15 +27,3 @@ Transitioning to Analytics Engineer role by learning modern data stack.
 ## Connect
 - LinkedIn: [Nagaraj Tamilmani](https://linkedin.com/in/nagaraj-tamilmani)
 - Learning in public. Follow along!
-```
-
-**2. Create a folder structure:**
-```
-Analytics-learning-journey/
-├── README.md
-├── week-1/
-│   └── notes.md
-├── week-2/
-│   └── notes.md
-└── projects/
-    └── (empty for now)
