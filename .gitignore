@@ -1,0 +1,1 @@
+Include target/, .metals/, .bloop/, and .history/ to ignore build output. Add .idea/ and .vscode/ for IDE files, and include .env and class files so local config and build caches stay out of your repository.
