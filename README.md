@@ -1,29 +1,12 @@
-# Analytics Engineer Learning Journey
+# Analytics Learning Journey — Compliance & Anomaly Detection Radar
 
-## About Me
-Senior Manager at Standard Chartered Bank with 15+ years in banking analytics.
-Transitioning to Analytics Engineer role by learning modern data stack.
+An open-source forensic compliance and anomaly detection radar built with **Scala 3**, **sbt**, and **Metals**, structured around a three-tier architecture:
 
-## Skills I'm Building
-- [ ] dbt (Data Build Tool)
-- [ ] BigQuery / Cloud Data Warehouses
-- [ ] Python for Data Engineering
-- [ ] Git & Version Control
-- [ ] Airflow (Orchestration)
+1. **AI Extractor Service** — Parses unstructured filings into schema-constrained Scala 3 domain records with typed errors and provenance metadata.
+2. **Real-Time Streaming Pipeline** — Evaluates live streams against deterministic policy gates (Allow / Ask / Deny) and anomaly signals, with DLQ quarantine.
+3. **Lakehouse Storage Layer** — Persists Bronze, Silver, and Gold layers with schema evolution and point-in-time audit replay.
 
-## Progress Tracker
-
-| Week | What I Learned | Hours |
-|------|----------------|-------|
-| Week 1 | dbt Fundamentals - Models, Sources | 5 |
-| Week 2 | | |
-| Week 3 | | |
-
-## Projects (Coming Soon)
-1. Banking Analytics Pipeline (dbt)
-2. Customer Segmentation (Python + SQL)
-3. Automated Reporting Dashboard
-
-## Connect
-- LinkedIn: [Nagaraj Tamilmani](https://linkedin.com/in/nagaraj-tamilmani)
-- Learning in public. Follow along!
+## Security & Data Boundary
+- Code and proprietary/sensitive datasets stay strictly separated.
+- Public filings are used for development and benchmarking; private enterprise deployments run inside isolated customer perimeters with zero hardcoded secrets.
+- See [SECURITY.md](./SECURITY.md) and [docs/project-plan.md](./docs/project-plan.md).
